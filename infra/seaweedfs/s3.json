@@ -1,0 +1,11 @@
+{
+  "identities": [
+    {
+      "name": "docflow-app",
+      "credentials": [
+        { "accessKey": "docflow_access", "secretKey": "docflow_secret_dev" }
+      ],
+      "actions": ["Admin", "Read", "Write", "List", "Tagging"]
+    }
+  ]
+}
